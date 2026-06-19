@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Report Incident</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">Lagos Police</div>
+</header>
+
+<section class="form-container">
+  <h2>Report an Incident</h2>
+
+  <form id="reportForm">
+    
+    <label>Report Type</label>
+    <select id="type">
+      <option value="good">Good</option>
+      <option value="bad">Bad</option>
+      <option value="neutral">Neutral</option>
+    </select>
+
+    <label>Police Name</label>
+    <input type="text" id="name" required>
+
+    <label>Police ID</label>
+    <input type="text" id="policeId">
+
+    <label>Description</label>
+    <textarea id="description"></textarea>
+
+    <label>Date</label>
+    <input type="date" id="date">
+
+    <label>Time</label>
+    <input type="time" id="time">
+
+    <label>Location</label>
+    <input type="text" id="location">
+
+    <label>Upload Images</label>
+    <input type="file" multiple>
+
+    <button type="submit" class="btn primary">Submit Report</button>
+
+  </form>
+</section>
+
+<script src="js/app.js"></script>
+</body>
+</html>

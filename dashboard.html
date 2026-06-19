@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="css/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>Lagos Police</h2>
+    <ul>
+      <li class="active">Dashboard</li>
+      <li>Reports</li>
+      <li>Map View</li>
+      <li>Officers</li>
+      <li>Settings</li>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- TOP BAR -->
+    <div class="topbar">
+      <h1>Dashboard Overview</h1>
+      <button class="btn">This Month</button>
+    </div>
+
+    <!-- STATS -->
+    <div class="stats-grid">
+      <div class="card">
+        <h3 id="total">0</h3>
+        <p>Total Reports</p>
+      </div>
+      <div class="card green">
+        <h3 id="good">0</h3>
+        <p>Good Reports</p>
+      </div>
+      <div class="card red">
+        <h3 id="bad">0</h3>
+        <p>Bad Reports</p>
+      </div>
+      <div class="card">
+        <h3 id="neutral">0</h3>
+        <p>Neutral</p>
+      </div>
+    </div>
+
+    <!-- CHARTS -->
+    <div class="charts">
+      <div class="chart-card">
+        <h3>Reports Over Time</h3>
+        <canvas id="lineChart"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h3>Report Distribution</h3>
+        <canvas id="pieChart"></canvas>
+      </div>
+    </div>
+
+    <!-- TABLE -->
+    <div class="table-card">
+      <h3>Most Reported Officers</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>ID</th>
+            <th>Mentions</th>
+            <th>Good</th>
+            <th>Bad</th>
+          </tr>
+        </thead>
+        <tbody id="officerTable"></tbody>
+      </table>
+    </div>
+
+  </main>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
